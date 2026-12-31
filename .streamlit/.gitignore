@@ -1,0 +1,20 @@
+# Private Credentials
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# VS Code Settings
+.vscode/
+
+# Temporary Files
+*.log
